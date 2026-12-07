@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Расписание 🎀</string>
+    <string name="widget_small_label">Расписание 4×2 🎀</string>
+    <string name="widget_large_label">Расписание 4×3 🎀</string>
+    <string name="widget_small_desc">Текущий урок, таймер и следующий урок</string>
+    <string name="widget_large_desc">Урок, таймер и мини-лента дня</string>
+</resources>
